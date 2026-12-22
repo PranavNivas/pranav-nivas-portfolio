@@ -133,6 +133,44 @@ header{background:rgba(247,245,240,.94);border-color:var(--line)}
 .tools span{border-color:#e2dce9;color:#55505b;background:#fff}.tools .tool-ps{border-color:#168ee866;color:#087fcf}.tools .tool-ai{border-color:#ed850066;color:#c77300}.tools .tool-ae{border-color:#7774e866;color:#615ecb}.tools .tool-pr{border-color:#c43dd566;color:#ae2cbe}
 .contact{border-color:var(--line)}.contact-link{border-color:#b9b2c0;color:#28242e}.footer{border-color:var(--line);color:#77716f}.lightbox{background:rgba(18,15,23,.96)}
 
+
+/* Unified white hero canvas: no boxed illustration, no physical desk props */
+:root{--paper:#f7f5f0;--ink:#171717;--muted:#77736f;--line:#dedbd5;--accent:#7138e8;--white:#fff;--ps:#168ee8;--ai:#ed8500;--ae:#7774e8;--pr:#c43dd5}
+body{background:var(--paper);color:var(--ink)}
+header{background:rgba(247,245,240,.94);border-color:var(--line)}
+.brand span{color:#7138e8}.links a:hover,.contact-link:hover{color:#7138e8}
+.hero{background:var(--paper);border-color:var(--line)}
+.hero-top .eyebrow:last-child,.hero-kicker{color:#6250a7}
+.hero h1{color:#171717}.hero h1 span{background:linear-gradient(100deg,#6230d9,#8a42e8 50%,#bd43d2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .intro{color:#56524f}
+.hero-button.primary{background:linear-gradient(110deg,#6432d7,#873ce5);color:#fff;box-shadow:0 8px 24px rgba(113,56,232,.18)}
+.hero-button.secondary{border:1px solid #aaa3b4;color:#28242e}
+.app-chip{background:#fff;border-color:#e4dfeb}.app-chip small{color:#6f6a73}
+.app-chip.ps{color:#087fcf}.app-chip.ai{color:#d97800}.app-chip.ae{color:#6664d7}.app-chip.pr{color:#b532c4}
+.hero-art{position:relative;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important;min-height:480px}
+.art-grid{display:none}
+.art-orbit{position:absolute;inset:0;width:100%;height:100%;stroke:#8c68dc;stroke-width:1.5;opacity:.55;animation:orbitDrift 32s linear infinite}
+.art-spark{color:#8050d9;text-shadow:none}.spark-b{color:#ed8500}.spark-c{position:absolute;right:17%;top:28%;color:#c43dd5;font-size:22px}
+.app-float{background:#fff;box-shadow:0 7px 20px rgba(34,24,47,.09);border-width:1px;border-style:solid}
+.app-ps{left:13%;top:25%;color:var(--ps);border-color:#168ee888}.app-ai{left:23%;bottom:17%;color:var(--ai);border-color:#ed850088}.app-ae{right:19%;top:13%;color:var(--ae);border-color:#7774e888}.app-pr{right:11%;bottom:22%;color:var(--pr);border-color:#c43dd588}
+.edit-timeline{position:absolute;left:30%;top:43%;width:47%;padding:14px;border:1px solid #e1d8ec;border-radius:7px;background:rgba(255,255,255,.82);box-shadow:0 8px 22px rgba(35,25,45,.06);transform:rotate(-5deg)}
+.timeline-head{color:#66577d}.timeline-track{background:#e9e4ef}
+.timeline-track i{background:linear-gradient(90deg,#168ee8,#7774e8)}.timeline-track i:nth-child(2){background:linear-gradient(90deg,#7774e8,#c43dd5)}.timeline-track i:nth-child(3){background:#ed8500}.timeline-track i:nth-child(4){background:#168ee8}
+.timeline-playhead{background:#c43dd5;box-shadow:0 0 6px rgba(196,61,213,.25)}
+.art-caption{color:#77716f}.art-caption span{color:#9a8baa}
+.hero-foot{border-color:var(--line);color:#77716f}
+.section{color:#171717}.section-head h2{color:#171717}.section-desc,.about-copy{color:#625e59}
+.filters .filter{border-color:#ded8e6;color:#514b58;background:#fff}.filters .filter:hover,.filters .filter.active{background:#7138e8;color:#fff;border-color:#7138e8}
+.thumb{background:#eeeaf2}.work-caption p,.tag{color:#77716f}.work-caption h3{color:#171717}
+.progress{background:linear-gradient(90deg,var(--ps),var(--ae),var(--pr),var(--ai))}
+.video-section{background:#eeeaf5;border-color:#ded5ea}.video-section:before{background:radial-gradient(circle,rgba(153,153,255,.17),transparent 68%)}
+.about h2 span,.contact h2 span{color:#7138e8}.facts{border-color:var(--line)}.fact small{color:#77716f}.fact strong{color:#242126}
+.tools span{border-color:#e2dce9;color:#55505b;background:#fff}.tools .tool-ps{border-color:#168ee866;color:#087fcf}.tools .tool-ai{border-color:#ed850066;color:#c77300}.tools .tool-ae{border-color:#7774e866;color:#615ecb}.tools .tool-pr{border-color:#c43dd566;color:#ae2cbe}
+.contact{border-color:var(--line)}.contact-link{border-color:#b9b2c0;color:#28242e}.footer{border-color:var(--line)}
+@media(max-width:900px){.hero-art{min-height:400px}}
+@media(max-width:560px){.hero-art{min-height:310px}.edit-timeline{left:26%;width:52%;top:39%;padding:9px}.app-ps{left:8%;top:22%}.app-ai{left:12%;bottom:13%}.app-ae{right:12%;top:10%}.app-pr{right:6%;bottom:17%}}
+@media(prefers-reduced-motion:reduce){.art-orbit,.app-float{animation:none!important}}
+
 </style>
 </head>
 <body><div class="progress" id="scrollProgress"></div>
@@ -145,14 +183,12 @@ header{background:rgba(247,245,240,.94);border-color:var(--line)}
 <p class="intro">Visual Designer & Multimedia Creative. I create visual identities, campaign artwork and moving images that make ideas clear, memorable and engaging.</p>
 <div class="hero-actions"><a class="hero-button primary" href="#motion">▶ &nbsp; View showreel</a><a class="hero-button secondary" href="#work">Explore works ↗</a></div>
 <div class="hero-apps" aria-label="Creative software"><span class="app-chip ps">Ps <small>Photoshop</small></span><span class="app-chip ai">Ai <small>Illustrator</small></span><span class="app-chip ae">Ae <small>After Effects</small></span><span class="app-chip pr">Pr <small>Premiere Pro</small></span></div></div>
-<div class="hero-art" aria-label="Creative tools collage"><div class="art-grid"></div>
-<svg class="art-orbit" viewBox="0 0 620 500" fill="none" aria-hidden="true"><path d="M35 300C92 64 320 18 468 100C616 182 574 365 407 418C230 475 64 432 35 300Z"/><path d="M100 75C235 20 432 54 520 180" stroke-dasharray="4 10"/></svg>
-<div class="art-spark spark-a">✳</div><div class="art-spark spark-b">✦</div>
-<div class="film-ribbon"><svg viewBox="0 0 520 170" fill="none" aria-hidden="true"><path d="M8 120C90 15 180 12 256 82S408 155 512 38" stroke="currentColor" stroke-width="30" stroke-linecap="round" opacity=".25"/><path d="M8 120C90 15 180 12 256 82S408 155 512 38" stroke="currentColor" stroke-width="2" stroke-dasharray="7 9" opacity=".8"/></svg></div>
-<div class="clapper"><div class="clap-top"><i></i><i></i><i></i><i></i></div><div class="clap-face"><span class="play-triangle"></span><small>FRAME / 001</small></div></div>
-<div class="tablet"><div class="tablet-rim"><div class="tablet-surface"><div class="tablet-grid"></div><div class="tablet-cursor">↖</div><div class="tablet-knob"></div></div></div><div class="tablet-brand">CREATIVE SURFACE / 01</div></div><div class="stylus"></div>
+<div class="hero-art" aria-label="Adobe-inspired creative motion doodles">
+<svg class="art-orbit" viewBox="0 0 620 500" fill="none" aria-hidden="true"><path d="M42 290C105 74 300 22 460 92C608 158 592 340 430 414C265 490 62 434 42 290Z"/><path d="M105 85C230 18 420 58 535 190" stroke-dasharray="3 10"/><path d="M65 365C170 440 345 455 480 375" stroke-dasharray="2 9"/></svg>
+<div class="art-spark spark-a">✳</div><div class="art-spark spark-b">✦</div><div class="art-spark spark-c">✧</div>
+<div class="app-float app-ps">Ps</div><div class="app-float app-ai">Ai</div><div class="app-float app-ae">Ae</div><div class="app-float app-pr">Pr</div>
 <div class="edit-timeline"><div class="timeline-head"><span>SEQUENCE 01</span><span>00:24:18</span></div><div class="timeline-track"><i></i><i></i><i></i><i></i></div><div class="timeline-track"><i></i><i></i><i></i></div><div class="timeline-playhead"></div></div>
-<div class="app-float app-ps">Ps</div><div class="app-float app-ai">Ai</div><div class="app-float app-ae">Ae</div><div class="app-float app-pr">Pr</div><div class="art-caption mono">TOOLS OF THE TRADE <span>— 2026</span></div>
+<div class="art-caption mono">IDEAS IN MOTION <span>— 2026</span></div>
 </div></div><div class="hero-foot"><span class="mono">INDEPENDENT BY NATURE. CREATIVE BY DESIGN.</span><span class="mono">BASED IN COIMBATORE, INDIA ↗</span></div></section>
 <section id="work" class="section wrap"><div class="section-head"><div><p class="eyebrow">01 — Selected work</p><h2>A closer look.</h2></div><p class="section-desc">Browse by format. Select any artwork to open it on its own, at a larger size.</p></div>
 <div class="filters" role="group" aria-label="Filter portfolio work"><button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="poster">Posters</button><button class="filter" data-filter="social">Social media</button><button class="filter" data-filter="print">Print</button><button class="filter" data-filter="logo">Logos & identity</button></div>
