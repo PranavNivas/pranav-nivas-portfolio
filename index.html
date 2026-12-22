@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f4f3ef">
-<meta name="description" content="Pranav Nivas — Visual Designer and Multimedia Creative based in Coimbatore, India.">
-<title>Pranav Nivas — Visual Designer & Multimedia Creative</title>
+<meta name="description" content="Pranav Nivas — Graphic Designer, Video Editor and Motion Creative based in Coimbatore, India.">
+<title>Pranav Nivas — Graphic Designer & Video Editor</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -184,18 +184,52 @@ header{background:rgba(247,245,240,.94);border-color:var(--line)}
 .hero-foot{font-size:8px;letter-spacing:.1em}
 @media(max-width:700px){.hero-role{font-size:21px}.hero-experience{font-size:12px}.hero-availability{font-size:11px}}
 
+
+/* Accessible light/dark theme toggle */
+:root{color-scheme:light}
+body{transition:background-color .28s ease,color .28s ease}
+.nav-actions{display:flex;align-items:center;gap:18px}
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:8px 11px;font:10px "DM Mono",monospace;letter-spacing:.06em;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.theme-toggle:hover{border-color:var(--accent)}
+.theme-toggle-icon{font-size:14px;line-height:1}
+body.dark-mode{--paper:#19181e;--ink:#eeeaf3;--muted:#aaa5b2;--line:#3b3842;--white:#24222a;background:var(--paper);color:var(--ink);color-scheme:dark}
+body.dark-mode header{background:rgba(25,24,30,.95);border-color:var(--line)}
+body.dark-mode .hero{background:var(--paper);border-color:var(--line)}
+body.dark-mode .hero h1,body.dark-mode .hero-role,body.dark-mode .section-head h2,body.dark-mode .work-caption h3,body.dark-mode .fact strong,body.dark-mode .about h2,body.dark-mode .contact h2{color:var(--ink)}
+body.dark-mode .hero .intro,body.dark-mode .about-copy{color:#c7c2cd}
+body.dark-mode .hero-experience,body.dark-mode .hero-availability,body.dark-mode .eyebrow,body.dark-mode .section-desc,body.dark-mode .work-caption p,body.dark-mode .tag,body.dark-mode .fact small,body.dark-mode .footer{color:var(--muted)}
+body.dark-mode .hero-art .app-float{background:#292630;box-shadow:0 7px 20px rgba(0,0,0,.2)}
+body.dark-mode .edit-timeline{background:rgba(40,36,47,.94);border-color:#514a5a}
+body.dark-mode .timeline-head,body.dark-mode .art-caption{color:#c3bbcf}
+body.dark-mode .timeline-track{background:#38323f;border-color:#514a5a}
+body.dark-mode .section{color:var(--ink)}
+body.dark-mode .filters .filter{background:#24222a;border-color:#494450;color:#d8d2df}
+body.dark-mode .filters .filter:hover,body.dark-mode .filters .filter.active{background:#765bd6;border-color:#765bd6;color:#fff}
+body.dark-mode .thumb{background:#292630}
+body.dark-mode .video-section{background:#222028;border-color:var(--line);color:#eeeaf3}
+body.dark-mode .video-section .section-desc{color:#bdb7c5}
+body.dark-mode .video{background:#292630;border-color:#45404d}
+body.dark-mode .video-copy p{color:#b8b2c0}
+body.dark-mode .facts,body.dark-mode .contact,body.dark-mode .footer{border-color:var(--line)}
+body.dark-mode .tools span{background:#24222a;border-color:#494450;color:#d8d2df}
+body.dark-mode .contact-link{color:var(--ink);border-color:#aaa2b4}
+body.dark-mode .hero-button.secondary{border-color:#5b5368;color:#eeeaf3}
+body.dark-mode .hero-foot{color:var(--muted);border-color:var(--line)}
+@media(max-width:480px){.nav-actions{gap:10px}.theme-toggle{padding:7px 9px}.theme-toggle-label{display:none}}
+@media(prefers-reduced-motion:reduce){body{transition:none}}
+
 </style>
 </head>
 <body><div class="progress" id="scrollProgress"></div>
-<header><nav class="nav wrap"><a class="brand" href="#home">PN<span>®</span></a><div class="links"><a href="#work">Work</a><a href="#motion">Motion</a><a href="#about">About</a></div><a class="nav-mail" href="mailto:pranavnivasaug30@gmail.com">Get in touch ↗</a></nav></header>
+<header><nav class="nav wrap"><a class="brand" href="#home">PN<span>®</span></a><div class="links"><a href="#work">Work</a><a href="#motion">Motion</a><a href="#about">About</a></div><div class="nav-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">Dark</span></button><a class="nav-mail" href="mailto:pranavnivasaug30@gmail.com">Get in touch ↗</a></div></nav></header>
 <main id="home">
 <section class="hero wrap" id="home">
 <div class="hero-top"><p class="eyebrow">Creative portfolio · Coimbatore, India</p><p class="eyebrow">Campaign design / Video editing / Motion</p></div>
 <div class="hero-layout">
 <div class="hero-copy"><p class="hero-kicker mono"><span class="kicker-line"></span> DESIGN THAT WORKS. STORIES THAT MOVE.</p><h1>PRANAV<br><span>NIVAS.</span></h1>
 <h2 class="hero-role">Graphic Designer &amp; Video Editor</h2>
-<p class="intro">I create automotive campaigns, digital creatives and videos — from dealership print campaigns to social-first content.</p>
-<p class="hero-experience">Currently creating for <strong>Lotus Hyundai, Coimbatore.</strong></p>
+<p class="intro">I create visual designs, digital campaigns and videos for brands across industries — combining graphic design, storytelling and motion.</p>
+<p class="hero-experience">Currently creating at <strong>Lotus Hyundai, Coimbatore</strong>, with experience across print, digital and video.</p>
 <div class="hero-actions"><a class="hero-button primary" href="#motion">▶ &nbsp; View showreel</a><a class="hero-button secondary" href="#work">Explore works ↗</a></div>
 <p class="hero-availability">Open to full-time opportunities <span>and</span> select freelance projects.</p></div>
 <div class="hero-art" aria-label="Adobe-inspired creative motion doodles">
@@ -227,11 +261,29 @@ header{background:rgba(247,245,240,.94);border-color:var(--line)}
 <article class="video"><iframe loading="lazy" src="https://drive.google.com/file/d/1qkZAGEdHgM4fOkz6Whg_hgAQpETLVWz5/preview" title="Certa Rally event video" allow="autoplay; fullscreen" allowfullscreen></iframe><div class="video-copy"><h3>Certa Rally</h3><p>Event coverage · Storytelling</p></div></article>
 <article class="video"><iframe loading="lazy" src="https://drive.google.com/file/d/1Pz9OM1TJTlU-yhewYyItAcHy807-cfe4/preview" title="Wedding invitation motion project" allow="autoplay; fullscreen" allowfullscreen></iframe><div class="video-copy"><h3>Wedding Invitation</h3><p>Personal project · Motion design</p></div></article>
 </div></div></section>
-<section id="about" class="section wrap"><div class="about"><div><p class="eyebrow">03 — About</p><h2>I'm Pranav.<br><span>I make things visual.</span></h2></div><div><p class="about-copy">I'm a Visual Designer & Multimedia Creative based in Coimbatore, India. My work spans graphic design, campaign communication, video editing, photography and motion-led content. Working across real briefs has taught me to balance creative ideas with clear messaging and thoughtful execution. I'm especially interested in growing further into motion graphics and video production.</p><div class="facts"><div class="fact"><small>Based in</small><strong>Coimbatore, India</strong></div><div class="fact"><small>Experience</small><strong>Lotus Hyundai · Jan 2024–Present</strong></div><div class="fact"><small>Education</small><strong>B.E. Automobile Engineering</strong></div><div class="fact"><small>Focus</small><strong>Design · Motion · Video</strong></div></div><div class="tools"><span class="tool-ps">Ps · Photoshop</span><span class="tool-ai">Ai · Illustrator</span><span class="tool-ae">Ae · After Effects</span><span class="tool-pr">Pr · Premiere Pro</span><span>DaVinci Resolve</span><span>CorelDRAW</span></div></div></div></section>
-<section id="contact" class="contact"><div class="wrap"><div class="contact-row"><div><p class="eyebrow">04 — Have a project in mind?</p><h2>Let's make<br><span>it matter.</span></h2></div><a class="contact-link" href="mailto:pranavnivasaug30@gmail.com">pranavnivasaug30@gmail.com ↗</a></div><div class="footer"><span>© 2026 PRANAV NIVAS</span><span>VISUAL DESIGNER & MULTIMEDIA CREATIVE</span><span>COIMBATORE, INDIA</span></div></div></section>
+<section id="about" class="section wrap"><div class="about"><div><p class="eyebrow">03 — About</p><h2>I'm Pranav.<br><span>I make things visual.</span></h2></div><div><p class="about-copy">I'm a Graphic Designer and Video Editor based in Coimbatore, India. I work across graphic design, brand communication, digital campaigns, video editing, photography and motion-led content. I enjoy adapting visual ideas to different audiences, platforms and industries — balancing creative thinking with clear communication and thoughtful execution. I'm especially interested in growing further into motion graphics and video production.</p><div class="facts"><div class="fact"><small>Based in</small><strong>Coimbatore, India</strong></div><div class="fact"><small>Experience</small><strong>Lotus Hyundai · Jan 2024–Present</strong></div><div class="fact"><small>Education</small><strong>B.E. Automobile Engineering</strong></div><div class="fact"><small>Focus</small><strong>Design · Motion · Video</strong></div></div><div class="tools"><span class="tool-ps">Ps · Photoshop</span><span class="tool-ai">Ai · Illustrator</span><span class="tool-ae">Ae · After Effects</span><span class="tool-pr">Pr · Premiere Pro</span><span>DaVinci Resolve</span><span>CorelDRAW</span></div></div></div></section>
+<section id="contact" class="contact"><div class="wrap"><div class="contact-row"><div><p class="eyebrow">04 — Have a project in mind?</p><h2>Let's make<br><span>it matter.</span></h2></div><a class="contact-link" href="mailto:pranavnivasaug30@gmail.com">pranavnivasaug30@gmail.com ↗</a></div><div class="footer"><span>© 2026 PRANAV NIVAS</span><span>GRAPHIC DESIGN · VIDEO · MOTION</span><span>COIMBATORE, INDIA</span></div></div></section>
 </main>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork preview"><button class="lightbox-close" id="closeLightbox" aria-label="Close preview">×</button><img id="lightboxImage" alt=""><div class="lightbox-label" id="lightboxLabel"></div></div>
 <script>
+
+const themeToggle=document.getElementById('themeToggle');
+const themeLabel=themeToggle.querySelector('.theme-toggle-label');
+const themeIcon=themeToggle.querySelector('.theme-toggle-icon');
+function setTheme(dark){
+ document.body.classList.toggle('dark-mode',dark);
+ themeToggle.setAttribute('aria-pressed',String(dark));
+ themeToggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+ themeLabel.textContent=dark?'Light':'Dark';
+ themeIcon.textContent=dark?'☀':'☾';
+}
+try{setTheme(localStorage.getItem('pranav-theme')==='dark')}catch(e){setTheme(false)}
+themeToggle.addEventListener('click',()=>{
+ const dark=!document.body.classList.contains('dark-mode');
+ setTheme(dark);
+ try{localStorage.setItem('pranav-theme',dark?'dark':'light')}catch(e){}
+});
+
 const filters=[...document.querySelectorAll('.filter')],cards=[...document.querySelectorAll('.work-card')];
 filters.forEach(btn=>btn.addEventListener('click',()=>{
  filters.forEach(b=>b.classList.toggle('active',b===btn));
