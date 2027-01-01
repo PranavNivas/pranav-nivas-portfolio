@@ -232,12 +232,12 @@ body.dark-mode .hero-foot{color:var(--muted);border-color:var(--line)}
 <p class="hero-experience">Currently creating at <strong>Lotus Hyundai, Coimbatore</strong>, with experience across print, digital and video.</p>
 <div class="hero-actions"><a class="hero-button primary" href="#motion">▶ &nbsp; View showreel</a><a class="hero-button secondary" href="#work">Explore works ↗</a></div>
 <p class="hero-availability">Open to full-time opportunities <span>and</span> select freelance projects.</p></div>
-<div class="hero-art" aria-label="Adobe-inspired creative motion doodles">
-<svg class="art-orbit" viewBox="0 0 620 500" fill="none" aria-hidden="true"><path d="M42 290C105 74 300 22 460 92C608 158 592 340 430 414C265 490 62 434 42 290Z"/><path d="M105 85C230 18 420 58 535 190" stroke-dasharray="3 10"/><path d="M65 365C170 440 345 455 480 375" stroke-dasharray="2 9"/></svg>
-<div class="art-spark spark-a">✳</div><div class="art-spark spark-b">✦</div><div class="art-spark spark-c">✧</div>
-<div class="app-float app-ps">Ps</div><div class="app-float app-ai">Ai</div><div class="app-float app-ae">Ae</div><div class="app-float app-pr">Pr</div>
-<div class="edit-timeline"><div class="timeline-head"><span>SEQUENCE 01</span><span>00:24:18</span></div><div class="timeline-track"><i></i><i></i><i></i><i></i></div><div class="timeline-track"><i></i><i></i><i></i></div><div class="timeline-playhead"></div></div>
-<div class="art-caption mono">IDEAS IN MOTION <span>— 2026</span></div>
+<div class="hero-art hero-art-editorial" aria-label="Design and motion editorial graphic">
+<div class="hero-art-index mono">INDEPENDENT CREATIVE PRACTICE <span>— 01</span></div>
+<div class="hero-art-type"><span>DESIGN</span><span class="art-and">&amp;</span><span class="art-motion">MOTION</span></div>
+<div class="hero-art-rule"></div>
+<div class="hero-art-bottom"><span>VISUAL STORIES<br>BUILT TO MOVE.</span><span class="hero-art-year">2024<br>—<br>2027</span></div>
+<div class="hero-art-orbit"></div>
 </div></div><div class="hero-foot"><span class="mono">CAMPAIGN DESIGN · VIDEO EDITING · MOTION</span><span class="mono">OPEN TO OPPORTUNITIES &amp; COLLABORATIONS ↗</span></div></section>
 <section id="work" class="section wrap"><div class="section-head"><div><p class="eyebrow">01 — Selected work</p><h2>A closer look.</h2></div><p class="section-desc">Browse by format. Select any artwork to open it on its own, at a larger size.</p></div>
 <div class="gallery gallery-featured" id="gallery">
@@ -368,5 +368,40 @@ window.addEventListener('scroll',updateProgress,{passive:true});updateProgress()
 @media(max-width:760px){
  .gallery-featured .thumb{aspect-ratio:4/3}
 }
+
+</style>
+
+<style>
+
+/* Minimal editorial hero: remove decorative app-interface clutter */
+.hero{padding-top:82px;padding-bottom:66px}
+.hero-top{margin-bottom:8px}
+.hero-layout{grid-template-columns:minmax(0,1.04fr) minmax(320px,.96fr);gap:clamp(28px,5vw,76px);min-height:500px;padding:34px 0 42px}
+.hero-copy{max-width:650px}
+.hero h1{font-size:clamp(76px,10.4vw,148px);line-height:.82;letter-spacing:-.105em;margin:8px 0 24px}
+.hero-art-editorial{height:440px;border:1px solid #393244;border-radius:2px;background:#17141e;box-shadow:none;padding:24px 26px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.hero-art-editorial:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,rgba(144,103,255,.13),transparent 48%),radial-gradient(ellipse at 78% 82%,rgba(117,91,219,.2),transparent 52%);z-index:-1}
+.hero-art-index{font:9px "DM Mono";letter-spacing:.12em;color:#aaa2b7}
+.hero-art-index span{color:#bba2ff}
+.hero-art-type{display:flex;flex-direction:column;align-items:flex-start;font:800 clamp(50px,7vw,96px)/.78 Manrope;letter-spacing:-.095em;color:#f3effa;position:relative;z-index:1}
+.hero-art-type .art-and{font-size:.42em;line-height:1.2;color:#a98aff;letter-spacing:-.04em;margin-left:9px}
+.hero-art-type .art-motion{color:#b59aff}
+.hero-art-rule{height:1px;background:linear-gradient(90deg,#b59aff 0 35%,#4d4658 35% 100%);width:100%}
+.hero-art-bottom{display:flex;justify-content:space-between;align-items:end;color:#bcb5ca;font:9px/1.7 "DM Mono";letter-spacing:.1em}
+.hero-art-year{text-align:right;color:#a68cf0}
+.hero-art-orbit{position:absolute;width:220px;height:220px;border:1px solid rgba(181,154,255,.24);border-radius:50%;right:-75px;top:75px}
+.hero-art-orbit:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:#b59aff;left:30px;top:38px;box-shadow:0 0 22px #b59aff}
+.hero .intro{max-width:500px}
+.hero-experience{max-width:480px}
+.hero-availability{margin-top:15px}
+.hero-foot{padding-top:14px}
+@media(max-width:760px){
+ .hero{padding-top:56px;padding-bottom:48px}
+ .hero-layout{grid-template-columns:1fr;min-height:0;gap:32px;padding:24px 0 32px}
+ .hero-art-editorial{height:290px}
+ .hero-art-type{font-size:clamp(52px,14vw,84px)}
+ .hero-art-orbit{width:170px;height:170px;right:-55px;top:55px}
+}
+@media(prefers-reduced-motion:reduce){.hero-art-editorial *{animation:none!important}}
 
 </style>
